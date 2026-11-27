@@ -1,7 +1,7 @@
 <template>
-  <q-item clickable tag="a" :href="link">
+  <q-item clickable tag="a" :href="link" class="ks-link">
     <q-item-section v-if="icon" avatar>
-      <q-icon :name="icon" />
+      <q-icon :name="icon" color="accent" />
     </q-item-section>
 
     <q-item-section>
@@ -41,3 +41,16 @@ export default defineComponent({
   },
 });
 </script>
+
+<style lang="scss" scoped>
+.ks-link {
+  border-radius: 10px;
+  margin-bottom: 2px;
+  font-weight: 500;
+  color: var(--ks-grafite);
+
+  &:hover {
+    background: rgba(200, 129, 47, 0.1);
+  }
+}
+</style>

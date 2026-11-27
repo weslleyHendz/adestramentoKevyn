@@ -1,1 +1,74 @@
-// app global css in SCSS form
+// Estilos globais — Kevyn Silva Adestramento
+
+:root {
+  --ks-grafite: #{$grafite};
+  --ks-caramelo: #{$caramelo};
+  --ks-cafe: #{$cafe};
+  --ks-areia: #{$areia};
+  --ks-musgo: #{$musgo};
+  --ks-borda: #E6DCCF;
+  --ks-texto-suave: #6B6058;
+  --ks-raio: 14px;
+}
+
+// Cores extras como classes utilitárias (text-caramelo, bg-areia...)
+@each $name, $color in (grafite: $grafite, caramelo: $caramelo, cafe: $cafe, areia: $areia, musgo: $musgo) {
+  .text-#{$name} { color: $color !important; }
+  .bg-#{$name} { background: $color !important; }
+}
+
+body {
+  background: var(--ks-areia);
+  color: var(--ks-grafite);
+}
+
+// Títulos em Montserrat, como o logo
+h1, h2, h3, h4, h5, h6,
+.text-h1, .text-h2, .text-h3, .text-h4, .text-h5, .text-h6,
+.ks-display {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+// Rótulo pequeno em caixa alta espaçada ("ADESTRAMENTO")
+.ks-eyebrow {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ks-caramelo);
+}
+
+.ks-card {
+  background: #fff;
+  border: 1px solid var(--ks-borda);
+  border-radius: var(--ks-raio);
+  box-shadow: 0 1px 2px rgba(30, 26, 23, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(30, 26, 23, 0.08);
+  }
+}
+
+// Círculo caramelo que ecoa o símbolo do logo
+.ks-icon-badge {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(200, 129, 47, 0.14);
+  color: var(--ks-caramelo);
+}
+
+.ks-whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 3000;
+}

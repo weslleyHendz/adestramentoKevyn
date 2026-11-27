@@ -1,46 +1,18 @@
 <template>
-  <q-page class="row">
-    <div class="full-height">
-      <div class="row">
-        <div class="q-pa-md q-gutter-md">
-          <q-card class="my-card row justify-center">
-            <q-icon
-              class="col-12 q-mt-sm"
-              size="100px"
-              name="engineering"
-              color="black"
-            />
-
-            <q-card-section>
-              <div class="text-right"></div>
-            </q-card-section>
-
-            <q-card-section class="text-h2">
-              Em manutenção
-
-              <br />
-            </q-card-section>
-          </q-card>
-        </div>
+  <q-page class="flex flex-center q-pa-lg">
+    <div class="ks-card q-pa-xl text-center" style="max-width: 480px">
+      <div class="ks-icon-badge">
+        <q-icon name="construction" size="32px" />
       </div>
+      <div class="text-h5 q-mt-md">Em construção</div>
+      <p class="q-mt-sm q-mb-none" style="color: var(--ks-texto-suave)">
+        Esta página está sendo preparada. Enquanto isso, fale com a gente pelo
+        WhatsApp.
+      </p>
     </div>
   </q-page>
 </template>
 
 <script>
-export default {
-  setup() {
-    return {
-      obedienciaBasica:
-        "A obediência básica é o mínimo necessário para seu cão poder participar em harmonia da rotina em família.",
-    };
-  },
-};
+export default {};
 </script>
-<style lang="sass" scoped>
-.my-card
-  width: 100%
-  max-width: 100%
-  height: 100%
-  min-height: 100%
-</style>

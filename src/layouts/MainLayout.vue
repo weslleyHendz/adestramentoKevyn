@@ -1,34 +1,37 @@
 <template>
   <q-layout view="lHh Lpr lFf">
-    <q-header elevated>
-      <q-toolbar>
+    <q-header class="bg-grafite text-areia ks-header">
+      <q-toolbar class="q-py-sm">
         <q-btn
           flat
           dense
           round
           icon="menu"
           aria-label="Menu"
+          class="lt-md"
           @click="toggleLeftDrawer"
         />
 
-        <q-img
-          src="../../public/img/kevyn-preto.jpeg"
-          :ratio="1"
-          class="absolute-right q-mr-smx"
-          width="100px"
-        ></q-img>
+        <router-link to="/" class="ks-header__logo">
+          <img
+            src="brand/logo-horizontal-light.svg"
+            alt="Kevyn Silva Adestramento"
+          />
+        </router-link>
       </q-toolbar>
     </q-header>
 
-    <q-drawer v-model="leftDrawerOpen" show-if-above bordered class="bg-grey-1">
-      <div class="text-center q-my-md">
-        <q-img
-          src="../../public/img/kevyn-home.png"
-          width="25%"
-          class="q-pl-sm"
-        />
+    <q-drawer
+      v-model="leftDrawerOpen"
+      show-if-above
+      :width="264"
+      class="ks-drawer"
+    >
+      <div class="text-center q-pt-lg q-pb-md">
+        <img src="brand/symbol.svg" alt="" width="72" height="72" />
+        <div class="ks-eyebrow q-mt-sm">Adestramento</div>
       </div>
-      <q-list>
+      <q-list class="q-px-sm">
         <EssentialLink
           v-for="link in essentialLinks"
           :key="link.title"
@@ -96,3 +99,23 @@ export default defineComponent({
   },
 });
 </script>
+
+<style lang="scss" scoped>
+.ks-header {
+  border-bottom: 3px solid var(--ks-caramelo);
+}
+.ks-header__logo {
+  display: flex;
+  align-items: center;
+  margin-left: 8px;
+
+  img {
+    height: 46px;
+    width: auto;
+  }
+}
+.ks-drawer {
+  background: #fff;
+  border-right: 1px solid var(--ks-borda);
+}
+</style>

@@ -1,21 +1,18 @@
 <template>
-  <div class="fullscreen bg-blue text-white text-center q-pa-md flex flex-center">
+  <div class="fullscreen bg-grafite text-areia text-center q-pa-md flex flex-center">
     <div>
-      <div style="font-size: 30vh">
-        404
+      <img src="brand/symbol.svg" alt="" width="120" height="120" />
+      <div class="ks-display q-mt-lg" style="font-size: 72px; line-height: 1">404</div>
+      <div class="text-h6 q-mt-sm" style="opacity: 0.75">
+        Ops! Esta página saiu para passear.
       </div>
-
-      <div class="text-h2" style="opacity:.4">
-        Oops. Nothing here...
-      </div>
-
       <q-btn
         class="q-mt-xl"
-        color="white"
-        text-color="blue"
+        color="accent"
         unelevated
+        rounded
         to="/"
-        label="Go Home"
+        label="Voltar ao início"
         no-caps
       />
     </div>

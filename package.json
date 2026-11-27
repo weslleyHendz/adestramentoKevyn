@@ -1,8 +1,8 @@
 {
   "name": "kevyn",
   "version": "0.0.1",
-  "description": "A Quasar Framework app",
-  "productName": "Quasar App",
+  "description": "Adestramento de cães — Kevyn Silva",
+  "productName": "Kevyn Silva Adestramento",
   "author": "Weslley Da Costa Hendz <58227073+weslleyHendz@users.noreply.github.com>",
   "private": true,
   "scripts": {

@@ -39,7 +39,6 @@ module.exports = configure(function (ctx) {
       // 'line-awesome',
       // 'roboto-font-latin-ext', // this or either 'roboto-font', NEVER both!
 
-      'roboto-font', // optional, you are not bound to it
       'material-icons', // optional, you are not bound to it
     ],
 
@@ -137,13 +136,13 @@ module.exports = configure(function (ctx) {
       },
 
       manifest: {
-        name: `Quasar App`,
-        short_name: `Quasar App`,
-        description: `A Quasar Framework app`,
+        name: `Kevyn Silva Adestramento`,
+        short_name: `Kevyn Silva Adestramento`,
+        description: `Adestramento de cães — Kevyn Silva`,
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#ffffff',
-        theme_color: '#027be3',
+        background_color: '#F6F1EA',
+        theme_color: '#1E1A17',
         icons: [
           {
             src: 'icons/icon-128x128.png',
